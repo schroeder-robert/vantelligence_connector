@@ -1,9 +1,10 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
 name: Vantelligence Connector
-version: 0.0.80
+version: 0.0.81
 slug: vantelligence_connector
-description: MQTT Connector for devices in your camper.
+description: "Deprecated: replaced by native Home Assistant integrations, see the documentation."
 url: "https://github.com/schroeder-robert/vantelligence_connector"
+stage: deprecated
 arch:
   - armhf
   - armv7

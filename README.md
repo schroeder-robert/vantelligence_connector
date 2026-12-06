@@ -1,5 +1,36 @@
 # Home Assistant Add-on: Vantelligence Connector
 
+> [!WARNING]
+> **This add-on is deprecated and no longer maintained.**
+> It has been replaced by native Home Assistant integrations and dashboard cards,
+> one per device, installable from the Home Assistant Marketplace. They need no
+> MQTT broker and no extra container. Please migrate to the replacements below.
+
+## Migration
+
+| Connector module | Replacement |
+| --- | --- |
+| `Autoterm_Air_2D` | [ha-autoterm](https://github.com/schroeder-robert/ha-autoterm) |
+| `Ective_DSC`, `Ective_BB`, `Ective_CSI` | [ha-ective](https://github.com/schroeder-robert/ha-ective) |
+| `JBD_BMS` | [ha-jbd-bms](https://github.com/schroeder-robert/ha-jbd-bms) |
+| `Votronic_VCC_1212` | [ha-votronic](https://github.com/schroeder-robert/ha-votronic) |
+| `MPU_6050` | [ha-mpu6050](https://github.com/schroeder-robert/ha-mpu6050) and [ha-inclinometer-card](https://github.com/schroeder-robert/ha-inclinometer-card) |
+| `RaspberryPi_GPIO`, `RaspberryPi_Libgpiod` | [ha-linux-gpio](https://github.com/schroeder-robert/ha-linux-gpio) |
+| `MadeByRob_Bluetooth` | [ha-bluez-media](https://github.com/schroeder-robert/ha-bluez-media) |
+| `Pulseaudio`, `WirePlumber` | [ha-pulse-volume](https://github.com/schroeder-robert/ha-pulse-volume) and [ha-volume-slider](https://github.com/schroeder-robert/ha-volume-slider) |
+| `MadeByRob_Socketcan` | [ha-kcd-can](https://github.com/schroeder-robert/ha-kcd-can) and [ha-compass-card](https://github.com/schroeder-robert/ha-compass-card) |
+| `MCP23017`, `ADS1115`, `DS18B20` on Pekaway VAN PI boards | [ha-vanpi](https://github.com/schroeder-robert/ha-vanpi) |
+| `BME280`, `BH1750`, `PCA9685`, `Oleddisplay`, `MCP23017`/`ADS1115`/`DS18B20` on other boards, `MadeByRob_Arduino`, `RaspberryPi_RemoteGPIO` | No direct replacement. [ESPHome](https://esphome.io) covers these sensors and outputs. |
+
+Entities of the new integrations have new IDs, so dashboards and automations
+that use the MQTT entities of this add-on have to be adapted. Stop and
+uninstall the add-on once everything has moved, otherwise both may access the
+same serial ports and devices at the same time.
+
+---
+
+*The original documentation is kept below for reference.*
+
 A MQTT connector for devices, sensors and programms mostly used in camper vans. With support for Home Assistant.
 
 ![Supports aarch64 Architecture][aarch64-shield]
